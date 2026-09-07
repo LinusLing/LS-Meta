@@ -1,6 +1,6 @@
 # LS-Meta
 
-This is the PyTorch implementation for **LS-Meta** proposed in the paper **LS-Meta: Grounding Lightweight Meta-Embeddings in Network Structural Roles via LLM Supervision**.
+This is the PyTorch implementation for **LS-Meta** proposed in the paper **LS-Meta: Grounding Lightweight Meta-Embeddings with LLM-Guided Structural-Role Prototypes**.
 
 > The paper is currently under review.
 

@@ -1,0 +1,10 @@
+# Install PyTorch and a matching DGL build with METIS support first.
+# The reference Linux environment used PyTorch 2.4.0 and DGL 2.4.0+cu121.
+numpy==2.2.6
+scipy==1.15.3
+PyYAML>=6
+scikit-learn==1.7.2
+requests>=2.28,<3
+sentence-transformers==3.3.1
+transformers==4.46.3
+einops==0.8.2

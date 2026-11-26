@@ -1,0 +1,11 @@
+{
+  "dataset": {
+    "name": "gowalla",
+    "directory": "gowalla",
+    "expected_train_edges": 810128,
+    "expected_users": 29858,
+    "expected_items": 40981
+  },
+  "model": {"propagation_layers": 3},
+  "supervisor": {"alpha": 0.2}
+}

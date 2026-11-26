@@ -1,0 +1,79 @@
+{
+  "paths": {
+    "data_root": "data",
+    "cache_root": "artifacts/cache"
+  },
+  "data": {
+    "split_seed": 2024,
+    "validation_fraction": 0.3333333333333333,
+    "train_file": "train.txt",
+    "heldout_file": "test.txt",
+    "prepared_subdir": "prepared/split_seed_2024"
+  },
+  "model": {
+    "latent_dim": 128,
+    "coarse_codebook_size": 300,
+    "fine_codebook_size": 100,
+    "coarse_top_k": 2,
+    "fine_top_k": 4,
+    "propagation_layers": 4,
+    "gate": 0.2,
+    "soft_threshold": 1.0
+  },
+  "assignment": {
+    "refresh_interval": 5,
+    "refresh_chunk_size": 4096
+  },
+  "training": {
+    "batch_size": 32768,
+    "negative_size": 5,
+    "learning_rate": 0.003,
+    "l2": 0.0005,
+    "optimizer_weight_decay": 0.0,
+    "max_epochs": 900,
+    "evaluate_every": 5,
+    "early_stop_metric": "ndcg@5",
+    "early_stop_patience": 5,
+    "gradient_clip": 3.0,
+    "deterministic": true,
+    "device": "auto"
+  },
+  "evaluation": {
+    "cutoffs": [
+      5,
+      10,
+      20,
+      50
+    ],
+    "user_batch_size": 256
+  },
+  "supervisor": {
+    "seed": null,
+    "update_interval": 5,
+    "clusters_per_cycle": 5,
+    "cooldown_epochs": 20,
+    "sample_cap": 50,
+    "projection_exact_pair_limit": 100000,
+    "projection_sample_pairs": 4096,
+    "max_patch_age_epochs": 20,
+    "alpha": 0.2,
+    "llm": {
+      "model": "llama3.2:1b-instruct-q4_K_M",
+      "temperature": 0.0,
+      "seed": null,
+      "num_ctx": 4096,
+      "num_predict": 256,
+      "top_k": 40,
+      "top_p": 0.9,
+      "retries": 3,
+      "timeout_seconds": 120,
+      "endpoint": "http://127.0.0.1:11434"
+    },
+    "encoder": {
+      "model": "nomic-ai/nomic-embed-text-v1.5",
+      "revision": "e9b6763023c676ca8431644204f50c2b100d9aab",
+      "trust_remote_code": true,
+      "device": "cpu"
+    }
+  }
+}

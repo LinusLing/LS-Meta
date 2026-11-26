@@ -1,0 +1,11 @@
+{
+  "dataset": {
+    "name": "yelp2020",
+    "directory": "yelp2020",
+    "expected_train_edges": 1398438,
+    "expected_users": 71135,
+    "expected_items": 45063
+  },
+  "model": {"propagation_layers": 4},
+  "supervisor": {"alpha": 0.1}
+}

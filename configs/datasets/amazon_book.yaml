@@ -1,0 +1,11 @@
+{
+  "dataset": {
+    "name": "amazon-book",
+    "directory": "amazon-book",
+    "expected_train_edges": 2380730,
+    "expected_users": 52643,
+    "expected_items": 91599
+  },
+  "model": {"propagation_layers": 4},
+  "supervisor": {"alpha": 0.2}
+}
